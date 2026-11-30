@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "days": [
-    {
-      "count": 0,
-      "date": "2025-11-30"
-    },
     {
       "count": 0,
       "date": "2025-12-01"
@@ -1458,8 +1454,12 @@
       "date": "2026-11-28"
     },
     {
-      "count": 31,
+      "count": 35,
       "date": "2026-11-29"
+    },
+    {
+      "count": 0,
+      "date": "2026-11-30"
     }
   ],
   "login": "EthanChenHyland",
@@ -1738,23 +1738,25 @@
       "description": "",
       "issues_enabled": true,
       "languages": {
+        "Batchfile": 290,
         "CSS": 45867,
         "HTML": 1414,
         "Java": 218432,
         "JavaScript": 927931,
-        "Python": 48385,
-        "Shell": 473,
+        "PowerShell": 32624,
+        "Python": 55150,
+        "Shell": 14939,
         "TypeScript": 4115455
       },
       "latest_commit": {
-        "date": "2026-11-29",
-        "headline": "docs: verify complete GGJavaEZ recovery from main",
-        "url": "https://github.com/EthanChenHyland/GGJavaEZ/commit/1f81533a8d49ce2c77f5dc7eff570dd869442b17"
+        "date": "2026-11-30",
+        "headline": "test: record native Windows setup validation",
+        "url": "https://github.com/EthanChenHyland/GGJavaEZ/commit/d7abfd5b0e775454f33fca653a9d24b1729f75fb"
       },
       "name": "GGJavaEZ",
       "primary": "TypeScript",
-      "pushed": "2026-11-29",
-      "pushed_at": "2026-11-29T16:27:23Z",
+      "pushed": "2026-11-30",
+      "pushed_at": "2026-11-30T05:41:40Z",
       "release": null,
       "url": "https://github.com/EthanChenHyland/GGJavaEZ"
     },
