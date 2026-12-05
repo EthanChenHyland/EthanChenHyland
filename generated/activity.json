@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "days": [
-    {
-      "count": 0,
-      "date": "2025-12-05"
-    },
     {
       "count": 0,
       "date": "2025-12-06"
@@ -1458,8 +1454,12 @@
       "date": "2026-12-03"
     },
     {
-      "count": 0,
+      "count": 2,
       "date": "2026-12-04"
+    },
+    {
+      "count": 6,
+      "date": "2026-12-05"
     }
   ],
   "login": "EthanChenHyland",
@@ -1586,17 +1586,17 @@
       "languages": {
         "CSS": 53863,
         "HTML": 37076,
-        "JavaScript": 596399
+        "JavaScript": 597589
       },
       "latest_commit": {
-        "date": "2026-10-21",
-        "headline": "release: publish macOS archives without Developer ID signing",
-        "url": "https://github.com/EthanChenHyland/clarity/commit/c817b57da990e14fd07e04c24b61d33ef4655cec"
+        "date": "2026-12-05",
+        "headline": "Send max_completion_tokens on custom chat completion requests",
+        "url": "https://github.com/EthanChenHyland/clarity/commit/c7556edd2c506612a69c0733d6418b9fca8886f3"
       },
       "name": "clarity",
       "primary": "JavaScript",
-      "pushed": "2026-10-21",
-      "pushed_at": "2026-10-21T21:30:02Z",
+      "pushed": "2026-12-05",
+      "pushed_at": "2026-12-05T03:43:17Z",
       "release": {
         "date": "2026-10-21",
         "tag": "v0.2.19",
@@ -1749,14 +1749,14 @@
         "TypeScript": 4115455
       },
       "latest_commit": {
-        "date": "2026-11-30",
-        "headline": "test: record native Windows setup validation",
-        "url": "https://github.com/EthanChenHyland/GGJavaEZ/commit/d7abfd5b0e775454f33fca653a9d24b1729f75fb"
+        "date": "2026-12-05",
+        "headline": "docs: record verified final Mac recovery",
+        "url": "https://github.com/EthanChenHyland/GGJavaEZ/commit/4be43cf40fc7f8e4c7d9f51d0226bafbc1fa6bd2"
       },
       "name": "GGJavaEZ",
       "primary": "TypeScript",
-      "pushed": "2026-11-30",
-      "pushed_at": "2026-11-30T05:41:40Z",
+      "pushed": "2026-12-05",
+      "pushed_at": "2026-12-05T17:11:56Z",
       "release": null,
       "url": "https://github.com/EthanChenHyland/GGJavaEZ"
     },
