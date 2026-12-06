@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "days": [
-    {
-      "count": 0,
-      "date": "2025-12-06"
-    },
     {
       "count": 0,
       "date": "2025-12-07"
@@ -1460,6 +1456,10 @@
     {
       "count": 6,
       "date": "2026-12-05"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-06"
     }
   ],
   "login": "EthanChenHyland",
@@ -1744,7 +1744,7 @@
         "Java": 218432,
         "JavaScript": 927931,
         "PowerShell": 32624,
-        "Python": 55150,
+        "Python": 63271,
         "Shell": 14939,
         "TypeScript": 4115455
       },
