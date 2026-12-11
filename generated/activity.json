@@ -1,14 +1,6 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-11",
   "days": [
-    {
-      "count": 0,
-      "date": "2025-12-10"
-    },
-    {
-      "count": 0,
-      "date": "2025-12-11"
-    },
     {
       "count": 0,
       "date": "2025-12-12"
@@ -1214,7 +1206,7 @@
       "date": "2026-10-08"
     },
     {
-      "count": 3,
+      "count": 4,
       "date": "2026-10-09"
     },
     {
@@ -1254,15 +1246,15 @@
       "date": "2026-10-18"
     },
     {
-      "count": 19,
+      "count": 24,
       "date": "2026-10-19"
     },
     {
-      "count": 8,
+      "count": 9,
       "date": "2026-10-20"
     },
     {
-      "count": 25,
+      "count": 38,
       "date": "2026-10-21"
     },
     {
@@ -1270,7 +1262,7 @@
       "date": "2026-10-22"
     },
     {
-      "count": 6,
+      "count": 7,
       "date": "2026-10-23"
     },
     {
@@ -1278,11 +1270,11 @@
       "date": "2026-10-24"
     },
     {
-      "count": 15,
+      "count": 24,
       "date": "2026-10-25"
     },
     {
-      "count": 3,
+      "count": 4,
       "date": "2026-10-26"
     },
     {
@@ -1294,7 +1286,7 @@
       "date": "2026-10-28"
     },
     {
-      "count": 4,
+      "count": 7,
       "date": "2026-10-29"
     },
     {
@@ -1302,11 +1294,11 @@
       "date": "2026-10-30"
     },
     {
-      "count": 6,
+      "count": 12,
       "date": "2026-10-31"
     },
     {
-      "count": 12,
+      "count": 15,
       "date": "2026-11-01"
     },
     {
@@ -1346,23 +1338,23 @@
       "date": "2026-11-10"
     },
     {
-      "count": 5,
+      "count": 10,
       "date": "2026-11-11"
     },
     {
-      "count": 68,
+      "count": 132,
       "date": "2026-11-12"
     },
     {
-      "count": 84,
+      "count": 133,
       "date": "2026-11-13"
     },
     {
-      "count": 95,
+      "count": 96,
       "date": "2026-11-14"
     },
     {
-      "count": 24,
+      "count": 34,
       "date": "2026-11-15"
     },
     {
@@ -1370,11 +1362,11 @@
       "date": "2026-11-16"
     },
     {
-      "count": 11,
+      "count": 21,
       "date": "2026-11-17"
     },
     {
-      "count": 22,
+      "count": 37,
       "date": "2026-11-18"
     },
     {
@@ -1446,20 +1438,28 @@
       "date": "2026-12-05"
     },
     {
-      "count": 0,
+      "count": 11,
       "date": "2026-12-06"
     },
     {
-      "count": 0,
+      "count": 3,
       "date": "2026-12-07"
     },
     {
-      "count": 2,
+      "count": 7,
       "date": "2026-12-08"
     },
     {
-      "count": 0,
+      "count": 1,
       "date": "2026-12-09"
+    },
+    {
+      "count": 10,
+      "date": "2026-12-10"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-11"
     }
   ],
   "login": "EthanChenHyland",
@@ -1585,22 +1585,22 @@
       "issues_enabled": true,
       "languages": {
         "CSS": 53863,
-        "HTML": 37076,
-        "JavaScript": 597589
+        "HTML": 37502,
+        "JavaScript": 661950
       },
       "latest_commit": {
-        "date": "2026-12-05",
-        "headline": "Send max_completion_tokens on custom chat completion requests",
-        "url": "https://github.com/EthanChenHyland/clarity/commit/c7556edd2c506612a69c0733d6418b9fca8886f3"
+        "date": "2026-12-10",
+        "headline": "docs: prepare Clarity v0.2.20 release",
+        "url": "https://github.com/EthanChenHyland/clarity/commit/89543e06593731750754f3e614ebde8f59dff87b"
       },
       "name": "clarity",
       "primary": "JavaScript",
-      "pushed": "2026-12-05",
-      "pushed_at": "2026-12-05T03:43:17Z",
+      "pushed": "2026-12-10",
+      "pushed_at": "2026-12-10T11:59:42Z",
       "release": {
-        "date": "2026-10-21",
-        "tag": "v0.2.19",
-        "url": "https://github.com/EthanChenHyland/clarity/releases/tag/v0.2.19"
+        "date": "2026-12-10",
+        "tag": "v0.2.20",
+        "url": "https://github.com/EthanChenHyland/clarity/releases/tag/v0.2.20"
       },
       "url": "https://github.com/EthanChenHyland/clarity"
     },
@@ -1655,6 +1655,36 @@
         "url": "https://github.com/EthanChenHyland/DwarfStar/releases/tag/v1.1.1"
       },
       "url": "https://github.com/EthanChenHyland/DwarfStar"
+    },
+    {
+      "archived": false,
+      "branch": "main",
+      "description": "",
+      "issues_enabled": true,
+      "languages": {
+        "CSS": 28332,
+        "HTML": 3290,
+        "JavaScript": 239779,
+        "Python": 1284493,
+        "Shell": 4720,
+        "Swift": 16733,
+        "TypeScript": 156919
+      },
+      "latest_commit": {
+        "date": "2026-12-11",
+        "headline": "M17: 0.2.0 second model, Qwen4-35B-A3B Abliterated",
+        "url": "https://github.com/EthanChenHyland/DwarfStar-Q4/commit/12c26fd484caf784f04852a42354776063ad6d94"
+      },
+      "name": "DwarfStar-Q4",
+      "primary": "Python",
+      "pushed": "2026-12-11",
+      "pushed_at": "2026-12-11T01:39:26Z",
+      "release": {
+        "date": "2026-12-11",
+        "tag": "v0.2.0",
+        "url": "https://github.com/EthanChenHyland/DwarfStar-Q4/releases/tag/v0.2.0"
+      },
+      "url": "https://github.com/EthanChenHyland/DwarfStar-Q4"
     },
     {
       "archived": false,
