@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "days": [
-    {
-      "count": 0,
-      "date": "2025-12-13"
-    },
     {
       "count": 0,
       "date": "2025-12-14"
@@ -1454,12 +1450,16 @@
       "date": "2026-12-10"
     },
     {
-      "count": 27,
+      "count": 32,
       "date": "2026-12-11"
     },
     {
-      "count": 0,
+      "count": 1,
       "date": "2026-12-12"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-13"
     }
   ],
   "login": "EthanChenHyland",
@@ -1664,25 +1664,25 @@
       "languages": {
         "CSS": 28332,
         "HTML": 3300,
-        "JavaScript": 240323,
-        "Python": 1029643,
+        "JavaScript": 240491,
+        "Python": 1066862,
         "Shell": 4976,
         "Swift": 16957,
-        "TypeScript": 154153
+        "TypeScript": 154424
       },
       "latest_commit": {
         "date": "2026-12-11",
-        "headline": "agent-tools: ws 8.23.2 for GHSA-37g9-w4hg-h9qr",
-        "url": "https://github.com/EthanChenHyland/DwarfStar-Inkling/commit/18fd9c18bf6587e58363b62bd55041382371f37a"
+        "headline": "Release manifest for 0.2.0",
+        "url": "https://github.com/EthanChenHyland/DwarfStar-Inkling/commit/d973c1830a7d6ecd657d1e2f06eaf21f2f96b18d"
       },
       "name": "DwarfStar-Inkling",
       "primary": "Python",
-      "pushed": "2026-12-11",
-      "pushed_at": "2026-12-11T19:09:26Z",
+      "pushed": "2026-12-12",
+      "pushed_at": "2026-12-12T02:28:00Z",
       "release": {
-        "date": "2026-12-11",
-        "tag": "v0.1.0",
-        "url": "https://github.com/EthanChenHyland/DwarfStar-Inkling/releases/tag/v0.1.0"
+        "date": "2026-12-12",
+        "tag": "v0.2.0",
+        "url": "https://github.com/EthanChenHyland/DwarfStar-Inkling/releases/tag/v0.2.0"
       },
       "url": "https://github.com/EthanChenHyland/DwarfStar-Inkling"
     },
@@ -1694,25 +1694,25 @@
       "languages": {
         "CSS": 28332,
         "HTML": 3290,
-        "JavaScript": 240197,
-        "Python": 1311604,
+        "JavaScript": 240441,
+        "Python": 1336722,
         "Shell": 4720,
         "Swift": 16733,
-        "TypeScript": 156919
+        "TypeScript": 158476
       },
       "latest_commit": {
-        "date": "2026-12-11",
-        "headline": "0.2.1: transactional model switching, Abliterated Zed image validated",
-        "url": "https://github.com/EthanChenHyland/DwarfStar-Q4/commit/2ac67938b5aadb57bccc290b016cb8035e840f37"
+        "date": "2026-12-12",
+        "headline": "M19: 0.4.0 default model stops overthinking, mixed-precision target",
+        "url": "https://github.com/EthanChenHyland/DwarfStar-Q4/commit/31572a33b353c35b16ae2ba96497d48e11259d0c"
       },
       "name": "DwarfStar-Q4",
       "primary": "Python",
-      "pushed": "2026-12-11",
-      "pushed_at": "2026-12-11T13:53:36Z",
+      "pushed": "2026-12-12",
+      "pushed_at": "2026-12-12T17:28:32Z",
       "release": {
-        "date": "2026-12-11",
-        "tag": "v0.2.1",
-        "url": "https://github.com/EthanChenHyland/DwarfStar-Q4/releases/tag/v0.2.1"
+        "date": "2026-12-12",
+        "tag": "v0.4.0",
+        "url": "https://github.com/EthanChenHyland/DwarfStar-Q4/releases/tag/v0.4.0"
       },
       "url": "https://github.com/EthanChenHyland/DwarfStar-Q4"
     },
