@@ -31,9 +31,9 @@ and tools for the web. This page follows the work as it changes.</p>
 <!-- discovery:start -->
 <details>
 <summary><samp>THE FROG PICKED A PROJECT FOR YOU</samp></summary>
-<p><b><a href="https://github.com/EthanChenHyland/nitro-notes">nitro-notes</a></b></p>
-<p>Fast, offline desktop notes and tasks with checklists, search, and portable exports.</p>
-<p><sub>A rotating daily spotlight · 2026-12-22 UTC</sub></p>
+<p><b><a href="https://github.com/EthanChenHyland/outlook-electron">outlook-electron</a></b></p>
+<p>Unofficial Outlook web desktop client for macOS, modernized with Electron 44</p>
+<p><sub>A rotating daily spotlight · 2026-12-23 UTC</sub></p>
 </details>
 <!-- discovery:end -->
 
@@ -51,15 +51,15 @@ and tools for the web. This page follows the work as it changes.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/puzzle-dark.svg">
-  <img src="generated/puzzle.svg" width="620" alt="White king on d3; White queen on b2; Black king on e1. White to move, mate in one.">
+  <img src="generated/puzzle.svg" width="620" alt="White queen on b3; White king on f2; Black king on h1. White to move, mate in one.">
 </picture>
 <details>
 <summary><samp>NEED A HINT?</samp></summary>
-<p>The queen delivers mate on rank <b>2</b>. Look for a square that checks the king and removes its escape squares.</p>
+<p>The queen delivers mate on rank <b>3</b>. Look for a square that checks the king and removes its escape squares.</p>
 </details>
 <details>
 <summary><samp>REVEAL THE MOVE</samp></summary>
-<p><b>Qe2#</b> — move the queen from <b>b2</b> to <b>e2</b>. The black king is in check with no legal escape.</p>
+<p><b>Qh3#</b> — move the queen from <b>b3</b> to <b>h3</b>. The black king is in check with no legal escape.</p>
 <p><sub>One of 16 verified practice positions, rotating daily. # means checkmate.</sub></p>
 </details>
 <a name="more-fun-stuff"></a>
@@ -67,8 +67,8 @@ and tools for the web. This page follows the work as it changes.</p>
 <summary><samp>MORE FUN STUFF</samp></summary>
 
 <details>
-<summary><samp>OPEN THE 7-DAY ACTIVITY DIARY · 0 CONTRIBUTIONS</samp></summary>
-<table><thead><tr><th>Date (UTC)</th><th>Contributions</th></tr></thead><tbody><tr><td>2026-12-22</td><td>0</td></tr><tr><td>2026-12-21</td><td>0</td></tr><tr><td>2026-12-20</td><td>0</td></tr><tr><td>2026-12-19</td><td>0</td></tr><tr><td>2026-12-18</td><td>0</td></tr><tr><td>2026-12-17</td><td>0</td></tr><tr><td>2026-12-16</td><td>0</td></tr></tbody></table>
+<summary><samp>OPEN THE 7-DAY ACTIVITY DIARY · 14 CONTRIBUTIONS</samp></summary>
+<table><thead><tr><th>Date (UTC)</th><th>Contributions</th></tr></thead><tbody><tr><td>2026-12-23</td><td>1</td></tr><tr><td>2026-12-22</td><td>13</td></tr><tr><td>2026-12-21</td><td>0</td></tr><tr><td>2026-12-20</td><td>0</td></tr><tr><td>2026-12-19</td><td>0</td></tr><tr><td>2026-12-18</td><td>0</td></tr><tr><td>2026-12-17</td><td>0</td></tr></tbody></table>
 <p><sub>GitHub contribution-calendar counts, updated with the profile. The current UTC day may be incomplete.</sub></p>
 </details>
 <a name="field-guide"></a>
@@ -102,7 +102,7 @@ and tools for the web. This page follows the work as it changes.</p>
 </details>
 <details>
 <summary><samp>THIS WEEK IN NUMBERS</samp></summary>
-<p><b>0 contributions</b> across 0 active days.</p><p>-44 contributions compared with the preceding seven days (44).</p><p>Busiest day: No contributions in this window.</p><p><sub>2026-12-16 through 2026-12-22 UTC. The current day may be incomplete. Activity counts describe frequency, not code quality.</sub></p>
+<p><b>14 contributions</b> across 2 active days.</p><p>-29 contributions compared with the preceding seven days (43).</p><p>Busiest day: 2026-12-22 (13 contributions).</p><p><sub>2026-12-17 through 2026-12-23 UTC. The current day may be incomplete. Activity counts describe frequency, not code quality.</sub></p>
 </details>
 <details>
 <summary><samp>THE CHESS CORNER · 16 CHALLENGES</samp></summary>
@@ -421,8 +421,8 @@ and tools for the web. This page follows the work as it changes.</p>
 <summary><samp>THE YEAR, MONTH BY MONTH</samp></summary>
 <p>Open a month to see its activity and three busiest dates. Boundary months cover only the dates included in the rolling 365-day snapshot; today may be incomplete.</p>
 <details>
-<summary><samp>DECEMBER 2026 · 73 CONTRIBUTIONS</samp></summary>
-<p>9 active days across 22 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-12-11</td><td>32</td></tr><tr><td>2026-12-06</td><td>11</td></tr><tr><td>2026-12-10</td><td>10</td></tr></table><p><sub>Coverage: 2026-12-01 through 2026-12-22 UTC.</sub></p>
+<summary><samp>DECEMBER 2026 · 87 CONTRIBUTIONS</samp></summary>
+<p>11 active days across 23 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-12-11</td><td>32</td></tr><tr><td>2026-12-22</td><td>13</td></tr><tr><td>2026-12-06</td><td>11</td></tr></table><p><sub>Coverage: 2026-12-01 through 2026-12-23 UTC.</sub></p>
 </details>
 <details>
 <summary><samp>NOVEMBER 2026 · 686 CONTRIBUTIONS</samp></summary>
@@ -433,8 +433,8 @@ and tools for the web. This page follows the work as it changes.</p>
 <p>29 active days across 31 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-10-21</td><td>38</td></tr><tr><td>2026-10-19</td><td>24</td></tr><tr><td>2026-10-25</td><td>24</td></tr></table><p><sub>Coverage: 2026-10-01 through 2026-10-31 UTC.</sub></p>
 </details>
 <details>
-<summary><samp>SEPTEMBER 2026 · 686 CONTRIBUTIONS</samp></summary>
-<p>23 active days across 30 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-09-18</td><td>211</td></tr><tr><td>2026-09-17</td><td>125</td></tr><tr><td>2026-09-11</td><td>63</td></tr></table><p><sub>Coverage: 2026-09-01 through 2026-09-30 UTC.</sub></p>
+<summary><samp>SEPTEMBER 2026 · 690 CONTRIBUTIONS</samp></summary>
+<p>23 active days across 30 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-09-18</td><td>211</td></tr><tr><td>2026-09-17</td><td>125</td></tr><tr><td>2026-09-11</td><td>64</td></tr></table><p><sub>Coverage: 2026-09-01 through 2026-09-30 UTC.</sub></p>
 </details>
 <details>
 <summary><samp>AUGUST 2026 · 75 CONTRIBUTIONS</samp></summary>
@@ -470,7 +470,7 @@ and tools for the web. This page follows the work as it changes.</p>
 </details>
 <details>
 <summary><samp>DECEMBER 2025 · 0 CONTRIBUTIONS</samp></summary>
-<p>0 active days across 9 days in the snapshot.</p><p>No contributions recorded in this part of the calendar.</p><p><sub>Coverage: 2025-12-23 through 2025-12-31 UTC.</sub></p>
+<p>0 active days across 8 days in the snapshot.</p><p>No contributions recorded in this part of the calendar.</p><p><sub>Coverage: 2025-12-24 through 2025-12-31 UTC.</sub></p>
 </details>
 </details>
 <details>
@@ -774,13 +774,13 @@ and tools for the web. This page follows the work as it changes.</p>
 <div align="left">
 
 <!-- activity-text:start -->
-1864 contributions across 104 active days. Best Sunday–Saturday week: 399 contributions. 2025-12-23 through 2026-12-22, UTC.
+1882 contributions across 106 active days. Best Sunday–Saturday week: 399 contributions. 2025-12-24 through 2026-12-23, UTC.
 
-Current: 0 days (No active run). Longest within the last 365 days: 23 days (2026-10-07 / 2026-10-29).
+Current: 2 days (2026-12-22 / 2026-12-23). Longest within the last 365 days: 23 days (2026-10-07 / 2026-10-29).
 
-Last 7 UTC days: 0 contributions; previous 7 days: 44; last 30 days: 214 contributions over 16 active days. Includes today, which is unfinished.
+Last 7 UTC days: 14 contributions; previous 7 days: 43; last 30 days: 171 contributions over 17 active days. Includes today, which is unfinished.
 
-contributions: 1864, next checkpoint 1900; active days: 104, next checkpoint 125; languages: 15, next checkpoint 20. Activity uses the rolling 365-day window; language count uses current public code. These are automatic numeric checkpoints, not GitHub awards.
+contributions: 1882, next checkpoint 1900; active days: 106, next checkpoint 125; languages: 15, next checkpoint 20. Activity uses the rolling 365-day window; language count uses current public code. These are automatic numeric checkpoints, not GitHub awards.
 
 **Languages**
 
