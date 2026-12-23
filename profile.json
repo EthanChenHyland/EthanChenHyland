@@ -6,9 +6,36 @@
     }
   },
   "featured_repositories": [
-    "FunChessEngine",
-    "TowerLogic",
     "the-great-prompt-off",
-    "PianoMirRustPublic"
+    "clarity",
+    "PianoMirRustPublic",
+    "avoid.love"
+  ],
+  "experience": [
+    {
+      "when": "EXPECTED 2030",
+      "title": "Vanderbilt University",
+      "detail": "B.E. Computer Science, minor in Data Science"
+    },
+    {
+      "when": "2024 – NOW",
+      "title": "Wifi Concierge",
+      "detail": "Founder and web developer. 70+ individuals and families served."
+    },
+    {
+      "when": "SUMMER 2025",
+      "title": "Cleveland Clinic",
+      "detail": "Radiology intern. Machine learning, imaging, healthcare AI."
+    },
+    {
+      "when": "SUMMER 2025",
+      "title": "PCs for People",
+      "detail": "Technology intern. Refurbished computers for underserved families."
+    },
+    {
+      "when": "SUMMER 2024",
+      "title": "Hyland Software",
+      "detail": "R&D intern. Reviewed Hy-Tech Club courses, redesigned its homepage."
+    }
   ]
 }

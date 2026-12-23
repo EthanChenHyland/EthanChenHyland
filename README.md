@@ -13,7 +13,7 @@
   <img src="generated/identity.svg" width="620" alt="Ethan B. Chen · @EthanChenHyland · Code, experiments, systems">
 </picture>
 
-<p><samp><a href="#user-content-work">WORK</a> · <a href="#user-content-puzzle">DAILY PUZZLE</a> · <a href="#user-content-more-fun-stuff">MORE FUN STUFF</a> · <a href="#user-content-languages">LANGUAGES</a> · <a href="#user-content-activity">ACTIVITY</a></samp></p>
+<p><samp><a href="#user-content-work">WORK</a> · <a href="#user-content-play">PLAY</a> · <a href="#user-content-puzzle">DAILY PUZZLE</a> · <a href="#user-content-languages">LANGUAGES</a> · <a href="#user-content-activity">ACTIVITY</a></samp></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/stats-dark.svg">
@@ -25,8 +25,138 @@
   <img src="generated/hd-about.svg" width="620" alt="01 / About">
 </picture>
 
-<p>I’m Ethan. My public projects span machine learning, music analysis,<br>
-and tools for the web. This page follows the work as it changes.</p>
+<p>I’m Ethan, a computer science student at Vanderbilt. I build software<br>
+around AI and healthcare, computer vision, and music.</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/experience-dark.svg">
+  <img src="generated/experience.svg" width="620" alt="EXPECTED 2030: Vanderbilt University. B.E. Computer Science, minor in Data Science 2024 – NOW: Wifi Concierge. Founder and web developer. 70+ individuals and families served. SUMMER 2025: Cleveland Clinic. Radiology intern. Machine learning, imaging, healthcare AI. SUMMER 2025: PCs for People. Technology intern. Refurbished computers for underserved families. SUMMER 2024: Hyland Software. R&amp;D intern. Reviewed Hy-Tech Club courses, redesigned its homepage.">
+</picture>
+
+<a name="work"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/hd-recent-dark.svg">
+  <img src="generated/hd-recent.svg" width="620" alt="02 / Featured work">
+</picture>
+
+<!-- recent-links:start -->
+<a href="https://github.com/EthanChenHyland/the-great-prompt-off" title="Open the-great-prompt-off">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/work-the-great-prompt-off-dark.svg">
+  <img src="generated/work-the-great-prompt-off.svg" width="620" alt="the-great-prompt-off: Full-stack AI prompt-evaluation platform built with Next.js, TypeScript, Supabase/Postgres, and OpenRouter for live structured-extraction challenges. — open repository">
+</picture>
+</a>
+
+<details>
+<summary><samp>EXPLORE the-great-prompt-off</samp></summary>
+<div align="left">
+<p>Full-stack AI prompt-evaluation platform built with Next.js, TypeScript, Supabase/Postgres, and OpenRouter for live structured-extraction challenges.</p><p><b>Languages:</b> TypeScript · PLpgSQL · JavaScript · CSS</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/the-great-prompt-off/commit/02b472c7a15143398f089dbd99fbf69cbb947f0c">Comprehensive passthrough of README and MIT license</a><br><sub>2026-08-30 UTC</sub></p><p><samp><a href="https://github.com/EthanChenHyland/the-great-prompt-off">Code</a> · <a href="https://github.com/EthanChenHyland/the-great-prompt-off/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/the-great-prompt-off/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/the-great-prompt-off/issues">Issues</a></samp></p>
+</div>
+</details>
+
+<a href="https://github.com/EthanChenHyland/clarity" title="Open clarity">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/work-clarity-dark.svg">
+  <img src="generated/work-clarity.svg" width="620" alt="clarity: Open-source macOS AI overlay with screen assistance, local or cloud transcription, and bring-your-own-key AI providers. — open repository">
+</picture>
+</a>
+
+<details>
+<summary><samp>EXPLORE clarity</samp></summary>
+<div align="left">
+<p>Open-source macOS AI overlay with screen assistance, local or cloud transcription, and bring-your-own-key AI providers.</p><p><b>Languages:</b> JavaScript · CSS · HTML</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/clarity/commit/89543e06593731750754f3e614ebde8f59dff87b">docs: prepare Clarity v0.2.20 release</a><br><sub>2026-12-10 UTC</sub></p><p><b>Latest release:</b> <a href="https://github.com/EthanChenHyland/clarity/releases/tag/v0.2.20">v0.2.20</a> · 2026-12-10</p><p><samp><a href="https://github.com/EthanChenHyland/clarity">Code</a> · <a href="https://github.com/EthanChenHyland/clarity/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/clarity/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/clarity/issues">Issues</a></samp></p>
+</div>
+</details>
+
+<a href="https://github.com/EthanChenHyland/PianoMirRustPublic" title="Open PianoMirRustPublic">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/work-PianoMirRustPublic-dark.svg">
+  <img src="generated/work-PianoMirRustPublic.svg" width="620" alt="PianoMirRustPublic: Rust/Python music information retrieval system for aligning recorded performances with PDMX scores and evaluating note accuracy, chroma, timing, and tempo. — open repository">
+</picture>
+</a>
+
+<details>
+<summary><samp>EXPLORE PianoMirRustPublic</samp></summary>
+<div align="left">
+<p>Rust/Python music information retrieval system for aligning recorded performances with PDMX scores and evaluating note accuracy, chroma, timing, and tempo.</p><p><b>Languages:</b> Rust · Python</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/PianoMirRustPublic/commit/a4cedc91875f4ccb697f366cea6e1c4664ec36d1">Correct typo in README.md</a><br><sub>2026-08-30 UTC</sub></p><p><b>Latest release:</b> <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/releases/tag/v0.1.0">v0.1.0</a> · 2026-09-12</p><p><samp><a href="https://github.com/EthanChenHyland/PianoMirRustPublic">Code</a> · <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/issues">Issues</a></samp></p>
+</div>
+</details>
+
+<a href="https://github.com/EthanChenHyland/avoid.love" title="Open avoid.love">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/work-avoid.love-dark.svg">
+  <img src="generated/work-avoid.love.svg" width="620" alt="avoid.love: A cinematic, interactive love story in 28 chapters — scroll-driven films, tactile details, and a living finale. — open repository">
+</picture>
+</a>
+
+<details>
+<summary><samp>EXPLORE avoid.love</samp></summary>
+<div align="left">
+<p>A cinematic, interactive love story in 28 chapters — scroll-driven films, tactile details, and a living finale.</p><p><b>Languages:</b> JavaScript · HTML · Python · CSS</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/avoid.love/commit/ec0364c380d9ebdb97bd20cf58476e4ce6f898cc">Give the first Us photograph more scroll time</a><br><sub>2026-09-12 UTC</sub></p><p><samp><a href="https://github.com/EthanChenHyland/avoid.love">Code</a> · <a href="https://github.com/EthanChenHyland/avoid.love/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/avoid.love/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/avoid.love/issues">Issues</a></samp></p>
+</div>
+</details>
+<!-- recent-links:end -->
+
+<p><samp>LIVE · <a href="https://the-great-prompt-off.vercel.app">PROMPT-OFF</a> · <a href="https://avoid.love">AVOID.LOVE</a> · <a href="https://www.wifi-concierge.com/">WIFI CONCIERGE</a> · <a href="https://ethanbchen.com/">ETHANBCHEN.COM</a></samp></p>
+
+<!-- project-index:start -->
+<details>
+<summary><samp>BROWSE ALL 23 PROJECTS</samp></summary>
+<div align="left">
+<p>Public, non-fork projects, grouped by primary language.</p>
+<ul>
+<li><a href="https://github.com/EthanChenHyland/WinCodex">WinCodex</a> — C#</li>
+<li><a href="https://github.com/EthanChenHyland/avoid.love-v2">avoid.love-v2</a> — CSS</li>
+<li><a href="https://github.com/EthanChenHyland/avoid.love-v3">avoid.love-v3</a> — CSS</li>
+<li><a href="https://github.com/EthanChenHyland/wifi-concierge-site">wifi-concierge-site</a> — HTML</li>
+<li><a href="https://github.com/EthanChenHyland/avoid.love">avoid.love</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/chatgpt-web">chatgpt-web</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/clarity">clarity</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/coherence">coherence</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/FunChessEngine">FunChessEngine</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/grok-electron">grok-electron</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/kitcoscraper">kitcoscraper</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/nitro-notes">nitro-notes</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/outlook-electron">outlook-electron</a> — JavaScript</li>
+<li><a href="https://github.com/EthanChenHyland/DwarfStar">DwarfStar</a> — Python</li>
+<li><a href="https://github.com/EthanChenHyland/DwarfStar-Inkling">DwarfStar-Inkling</a> — Python</li>
+<li><a href="https://github.com/EthanChenHyland/DwarfStar-Q4">DwarfStar-Q4</a> — Python</li>
+<li><a href="https://github.com/EthanChenHyland/TowerLogic">TowerLogic</a> — Python</li>
+<li><a href="https://github.com/EthanChenHyland/PianoMirRustPublic">PianoMirRustPublic</a> — Rust</li>
+<li><a href="https://github.com/EthanChenHyland/avoid.love-v1">avoid.love-v1</a> — TypeScript</li>
+<li><a href="https://github.com/EthanChenHyland/ethanbchen.com">ethanbchen.com</a> — TypeScript</li>
+<li><a href="https://github.com/EthanChenHyland/Fall2026-CodingChallenge">Fall2026-CodingChallenge</a> — TypeScript</li>
+<li><a href="https://github.com/EthanChenHyland/GGJavaEZ">GGJavaEZ</a> — TypeScript</li>
+<li><a href="https://github.com/EthanChenHyland/the-great-prompt-off">the-great-prompt-off</a> — TypeScript</li>
+</ul>
+</div>
+</details>
+<!-- project-index:end -->
+
+<details>
+<summary><samp>WATCH THE PROJECTS IN MOTION</samp></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/demo-chess-dark.svg">
+  <img src="generated/demo-chess.svg" width="620" alt="Actual FunChessEngine self-play with search depth and node counts.">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/demo-piano-dark.svg">
+  <img src="generated/demo-piano.svg" width="620" alt="Actual Piano MIR pitch evidence from a controlled synthetic Minuet analysis.">
+</picture>
+
+<p><a href="https://www.ethanbchen.com/github/#demos">Play, pause, listen, and explore the demos ↗</a></p>
+
+</details>
+
+<a name="play"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/hd-play-dark.svg">
+  <img src="generated/hd-play.svg" width="620" alt="03 / Play">
+</picture>
 
 <!-- discovery:start -->
 <details>
@@ -78,7 +208,7 @@ and tools for the web. This page follows the work as it changes.</p>
 <p>Pick an interest to find a starting point in my work.</p>
 <details>
 <summary><samp>I LIKE GAMES &amp; SEARCH</samp></summary>
-<p><b>FunChessEngine</b></p><p>Follow a position from legal moves to search to evaluation. The recorded self-play demo below shows the engine choosing for both sides.</p><p><sub>JavaScript · Python · HTML · CSS · Makefile · Shell · latest push 2026-09-11</sub></p>
+<p><b>FunChessEngine</b></p><p>Follow a position from legal moves to search to evaluation. The recorded self-play demo under Featured Work shows the engine choosing for both sides.</p><p><sub>JavaScript · Python · HTML · CSS · Makefile · Shell · latest push 2026-09-11</sub></p>
 </details>
 <details>
 <summary><samp>I LIKE MUSIC &amp; SIGNALS</samp></summary>
@@ -90,7 +220,7 @@ and tools for the web. This page follows the work as it changes.</p>
 </details>
 <details>
 <summary><samp>I LIKE AI EXPERIMENTS</samp></summary>
-<p><b>the-great-prompt-off</b></p><p>Explore a project organized around comparing prompts. The project browser below contains its current languages and latest public activity.</p><p><sub>TypeScript · PLpgSQL · JavaScript · CSS · latest push 2026-08-30</sub></p>
+<p><b>the-great-prompt-off</b></p><p>Explore a project organized around comparing prompts. The project browser under Featured Work contains its current languages and latest public activity.</p><p><sub>TypeScript · PLpgSQL · JavaScript · CSS · latest push 2026-08-30</sub></p>
 </details>
 </details>
 <details>
@@ -576,127 +706,11 @@ and tools for the web. This page follows the work as it changes.</p>
 </details>
 <!-- profile-extras:end -->
 
-<a name="work"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/hd-recent-dark.svg">
-  <img src="generated/hd-recent.svg" width="620" alt="02 / Featured work">
-</picture>
-
-<!-- recent-links:start -->
-<a href="https://github.com/EthanChenHyland/FunChessEngine" title="Open FunChessEngine">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/work-FunChessEngine-dark.svg">
-  <img src="generated/work-FunChessEngine.svg" width="620" alt="FunChessEngine: Original Python chess engine and fully local ChessBase-style desktop workstation for play, analysis, PGN libraries, studies, training, tournaments, and engine development. — open repository">
-</picture>
-</a>
-
-<details>
-<summary><samp>EXPLORE FunChessEngine</samp></summary>
-<div align="left">
-<p>Original Python chess engine and fully local ChessBase-style desktop workstation for play, analysis, PGN libraries, studies, training, tournaments, and engine development.</p><p><b>Languages:</b> JavaScript · Python · HTML · CSS · Makefile · Shell</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/FunChessEngine/commit/7e994e4a7f44126cf2161a69d5b859772c02159b">Publish cross-platform tagged releases</a><br><sub>2026-09-11 UTC</sub></p><p><b>Latest release:</b> <a href="https://github.com/EthanChenHyland/FunChessEngine/releases/tag/v1.1.0">v1.1.0</a> · 2026-09-11</p><p><samp><a href="https://github.com/EthanChenHyland/FunChessEngine">Code</a> · <a href="https://github.com/EthanChenHyland/FunChessEngine/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/FunChessEngine/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/FunChessEngine/issues">Issues</a></samp></p>
-</div>
-</details>
-
-<a href="https://github.com/EthanChenHyland/TowerLogic" title="Open TowerLogic">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/work-TowerLogic-dark.svg">
-  <img src="generated/work-TowerLogic.svg" width="620" alt="TowerLogic: Computer vision and machine learning system for Clash Royale using PyTorch, YOLOv8, OpenCV, emulator control, and policy-based automated decision logic. — open repository">
-</picture>
-</a>
-
-<details>
-<summary><samp>EXPLORE TowerLogic</samp></summary>
-<div align="left">
-<p>Computer vision and machine learning system for Clash Royale using PyTorch, YOLOv8, OpenCV, emulator control, and policy-based automated decision logic.</p><p><b>Languages:</b> Python · Shell</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/TowerLogic/commit/666c34c1c3becb48a0f75159b4e9895d3571b084">Use Pillow-compatible ttkbootstrap version for release builds</a><br><sub>2026-09-12 UTC</sub></p><p><b>Latest release:</b> <a href="https://github.com/EthanChenHyland/TowerLogic/releases/tag/v0.1.0">v0.1.0</a> · 2026-09-12</p><p><samp><a href="https://github.com/EthanChenHyland/TowerLogic">Code</a> · <a href="https://github.com/EthanChenHyland/TowerLogic/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/TowerLogic/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/TowerLogic/issues">Issues</a></samp></p>
-</div>
-</details>
-
-<a href="https://github.com/EthanChenHyland/the-great-prompt-off" title="Open the-great-prompt-off">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/work-the-great-prompt-off-dark.svg">
-  <img src="generated/work-the-great-prompt-off.svg" width="620" alt="the-great-prompt-off: Full-stack AI prompt-evaluation platform built with Next.js, TypeScript, Supabase/Postgres, and OpenRouter for live structured-extraction challenges. — open repository">
-</picture>
-</a>
-
-<details>
-<summary><samp>EXPLORE the-great-prompt-off</samp></summary>
-<div align="left">
-<p>Full-stack AI prompt-evaluation platform built with Next.js, TypeScript, Supabase/Postgres, and OpenRouter for live structured-extraction challenges.</p><p><b>Languages:</b> TypeScript · PLpgSQL · JavaScript · CSS</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/the-great-prompt-off/commit/02b472c7a15143398f089dbd99fbf69cbb947f0c">Comprehensive passthrough of README and MIT license</a><br><sub>2026-08-30 UTC</sub></p><p><samp><a href="https://github.com/EthanChenHyland/the-great-prompt-off">Code</a> · <a href="https://github.com/EthanChenHyland/the-great-prompt-off/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/the-great-prompt-off/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/the-great-prompt-off/issues">Issues</a></samp></p>
-</div>
-</details>
-
-<a href="https://github.com/EthanChenHyland/PianoMirRustPublic" title="Open PianoMirRustPublic">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/work-PianoMirRustPublic-dark.svg">
-  <img src="generated/work-PianoMirRustPublic.svg" width="620" alt="PianoMirRustPublic: Rust/Python music information retrieval system for aligning recorded performances with PDMX scores and evaluating note accuracy, chroma, timing, and tempo. — open repository">
-</picture>
-</a>
-
-<details>
-<summary><samp>EXPLORE PianoMirRustPublic</samp></summary>
-<div align="left">
-<p>Rust/Python music information retrieval system for aligning recorded performances with PDMX scores and evaluating note accuracy, chroma, timing, and tempo.</p><p><b>Languages:</b> Rust · Python</p><p><b>Latest default-branch commit:</b><br><a href="https://github.com/EthanChenHyland/PianoMirRustPublic/commit/a4cedc91875f4ccb697f366cea6e1c4664ec36d1">Correct typo in README.md</a><br><sub>2026-08-30 UTC</sub></p><p><b>Latest release:</b> <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/releases/tag/v0.1.0">v0.1.0</a> · 2026-09-12</p><p><samp><a href="https://github.com/EthanChenHyland/PianoMirRustPublic">Code</a> · <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/commits/main">Commits</a> · <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/releases">Releases</a> · <a href="https://github.com/EthanChenHyland/PianoMirRustPublic/issues">Issues</a></samp></p>
-</div>
-</details>
-<!-- recent-links:end -->
-
-<!-- project-index:start -->
-<details>
-<summary><samp>BROWSE ALL 23 PROJECTS</samp></summary>
-<div align="left">
-<p>Public, non-fork projects, grouped by primary language.</p>
-<ul>
-<li><a href="https://github.com/EthanChenHyland/WinCodex">WinCodex</a> — C#</li>
-<li><a href="https://github.com/EthanChenHyland/avoid.love-v2">avoid.love-v2</a> — CSS</li>
-<li><a href="https://github.com/EthanChenHyland/avoid.love-v3">avoid.love-v3</a> — CSS</li>
-<li><a href="https://github.com/EthanChenHyland/wifi-concierge-site">wifi-concierge-site</a> — HTML</li>
-<li><a href="https://github.com/EthanChenHyland/avoid.love">avoid.love</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/chatgpt-web">chatgpt-web</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/clarity">clarity</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/coherence">coherence</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/FunChessEngine">FunChessEngine</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/grok-electron">grok-electron</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/kitcoscraper">kitcoscraper</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/nitro-notes">nitro-notes</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/outlook-electron">outlook-electron</a> — JavaScript</li>
-<li><a href="https://github.com/EthanChenHyland/DwarfStar">DwarfStar</a> — Python</li>
-<li><a href="https://github.com/EthanChenHyland/DwarfStar-Inkling">DwarfStar-Inkling</a> — Python</li>
-<li><a href="https://github.com/EthanChenHyland/DwarfStar-Q4">DwarfStar-Q4</a> — Python</li>
-<li><a href="https://github.com/EthanChenHyland/TowerLogic">TowerLogic</a> — Python</li>
-<li><a href="https://github.com/EthanChenHyland/PianoMirRustPublic">PianoMirRustPublic</a> — Rust</li>
-<li><a href="https://github.com/EthanChenHyland/avoid.love-v1">avoid.love-v1</a> — TypeScript</li>
-<li><a href="https://github.com/EthanChenHyland/ethanbchen.com">ethanbchen.com</a> — TypeScript</li>
-<li><a href="https://github.com/EthanChenHyland/Fall2026-CodingChallenge">Fall2026-CodingChallenge</a> — TypeScript</li>
-<li><a href="https://github.com/EthanChenHyland/GGJavaEZ">GGJavaEZ</a> — TypeScript</li>
-<li><a href="https://github.com/EthanChenHyland/the-great-prompt-off">the-great-prompt-off</a> — TypeScript</li>
-</ul>
-</div>
-</details>
-<!-- project-index:end -->
-
-<details>
-<summary><samp>WATCH THE PROJECTS IN MOTION</samp></summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/demo-chess-dark.svg">
-  <img src="generated/demo-chess.svg" width="620" alt="Actual FunChessEngine self-play with search depth and node counts.">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/demo-piano-dark.svg">
-  <img src="generated/demo-piano.svg" width="620" alt="Actual Piano MIR pitch evidence from a controlled synthetic Minuet analysis.">
-</picture>
-
-<p><a href="https://www.ethanbchen.com/github/#demos">Play, pause, listen, and explore the demos ↗</a></p>
-
-</details>
-
 <a name="languages"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/hd-stack-dark.svg">
-  <img src="generated/hd-stack.svg" width="620" alt="03 / Stack">
+  <img src="generated/hd-stack.svg" width="620" alt="04 / Stack">
 </picture>
 
 <picture>
@@ -706,7 +720,7 @@ and tools for the web. This page follows the work as it changes.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/atlas-dark.svg">
-  <img src="generated/atlas.svg" width="620" alt="Project atlas: connections between repositories and their languages. Expand the comparison below for all languages.">
+  <img src="generated/atlas.svg" width="620" alt="Project atlas: a grid of which main languages each repository contains. Expand the comparison below for all languages.">
 </picture>
 
 <!-- comparison:start -->
@@ -745,7 +759,7 @@ and tools for the web. This page follows the work as it changes.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/hd-stats-dark.svg">
-  <img src="generated/hd-stats.svg" width="620" alt="04 / Stats">
+  <img src="generated/hd-stats.svg" width="620" alt="05 / Stats">
 </picture>
 
 <picture>
@@ -802,13 +816,13 @@ contributions: 1882, next checkpoint 1900; active days: 106, next checkpoint 125
 
 **Featured work**
 
-**FunChessEngine** (JavaScript), pushed 2026-09-11. Original Python chess engine and fully local ChessBase-style desktop workstation for play, analysis, PGN libraries, studies, training, tournaments, and engine development.
-
-**TowerLogic** (Python), pushed 2026-09-12. Computer vision and machine learning system for Clash Royale using PyTorch, YOLOv8, OpenCV, emulator control, and policy-based automated decision logic.
-
 **the-great-prompt-off** (TypeScript), pushed 2026-08-30. Full-stack AI prompt-evaluation platform built with Next.js, TypeScript, Supabase/Postgres, and OpenRouter for live structured-extraction challenges.
 
+**clarity** (JavaScript), pushed 2026-12-10. Open-source macOS AI overlay with screen assistance, local or cloud transcription, and bring-your-own-key AI providers.
+
 **PianoMirRustPublic** (Rust), pushed 2026-09-12. Rust/Python music information retrieval system for aligning recorded performances with PDMX scores and evaluating note accuracy, chroma, timing, and tempo.
+
+**avoid.love** (JavaScript), pushed 2026-09-12. A cinematic, interactive love story in 28 chapters — scroll-driven films, tactile details, and a living finale.
 <!-- activity-text:end -->
 
 [Daily contribution data](generated/activity.json)

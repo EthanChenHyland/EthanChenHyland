@@ -66,11 +66,8 @@ artwork. Reduced-motion CSS disables the clip. All other panels stay still.
   where it is the primary language. The chart shows the largest six; other
   languages remain in the denominator and in the accessible text/snapshot.
   These are code-size measurements, not a proficiency ranking.
-- Recent work: the four most recently pushed public, non-fork, nonempty,
-  unarchived repositories, excluding the profile. GitHub descriptions are used
-  verbatim with visual truncation. `profile.json` supplies a sourced editorial
-  fallback for FunChessEngine, whose API description is empty. Other missing
-  descriptions are stated explicitly.
+- Featured work: the four repositories named in `profile.json`, in that order.
+  Descriptions come from GitHub, with optional sourced fallbacks in `profile.json`.
 - Pagination covers both repositories and languages. API failures stop the run
   before replacing graphics. Public snapshots allow offline reproduction.
 
@@ -96,7 +93,7 @@ Separate `-dark.svg` variants selected by GitHub-supported `<picture>` elements
 avoid depending only on a viewer's operating-system theme inside an SVG.
 Each SVG has a title and description; README images have alt text and the
 activity has a native text equivalent. The composition is centered with GitHub-supported HTML alignment. Native
-section links jump to work, languages, and activity. Each `work-N.svg` pair is
+section links jump to work, languages, and activity. Each `work-<repository>.svg` pair is
 wrapped in an HTML link, making the whole card keyboard-accessible and clickable.
 The frog is decorative and has no link to the source photo. Each project has
 an expandable panel with language information, its latest default-branch commit,
@@ -123,8 +120,8 @@ was also reviewed for GitHub sanitization, font embedding, and animation constra
 The font comes from [IBM Plex](https://github.com/IBM/plex), under the included
 SIL Open Font License. `assets/fonts/README.md` documents the subset.
 
-The project atlas connects every included repository to the six largest languages
-by aggregate bytes; a connection indicates presence, not expertise or volume.
+The project atlas is a grid of every included repository against the six largest
+languages by aggregate bytes; a filled square means presence, not expertise or volume.
 The expandable comparison lists every detected language. The frog's daily pick
 rotates deterministically through non-archived projects using the snapshot UTC date;
 it is a discovery shortcut, not an inferred recommendation. Numeric checkpoints
@@ -139,6 +136,10 @@ at 12); one firefly represents five contributions in the latest 7 days (rounded
 up, capped at 20). The frog consumes the visible dots in date order and resets
 at the end of each loop. It never changes account activity. Reduced-motion viewers
 get a static view. Project replay provenance is documented in `assets/demos/README.md`.
+
+## Experience
+
+`profile.json` → `experience` drives the timeline under About. It is hand-edited, never fetched. Update the image alt text in `README.md` to match.
 
 ## Featured work
 

@@ -20,6 +20,7 @@ from svg import ROOT, esc, line, rect, text, write_pair
 from features import draw_pulse, project_notes, project_index
 from profile_extras import extras
 from pond import draw_pond
+from experience import draw_experience
 from demos import draw_demos
 from observatory import draw_atlas, draw_milestones, comparison, discovery
 
@@ -235,7 +236,8 @@ def render(data, out):
     origin = date.fromisoformat(weeks[0][0])
     step = 574 / max(1, len(weeks)-1)
     first_month = date.fromisoformat(days[0]['date']).strftime('%b').upper()
-    body += text(40,39,first_month,9,'muted')
+    if date.fromisoformat(days[0]['date']).day <= 12:  # else it collides with the next month
+        body += text(40,39,first_month,9,'muted')
     last_month = date.fromisoformat(days[0]['date']).month
     calendar_rows = [[' ']*len(weeks) for _ in range(7)]
     for i, day in enumerate(days):
@@ -281,12 +283,13 @@ def render(data, out):
         body += text(0,55,'No public projects to show yet.',12,'muted')
     write_pair(out,'recent','Featured work',' '.join(summaries) or 'No public projects.',max(100, 34+114*len(recent)),body)
 
-    for i, (name, title) in enumerate((('about','ABOUT'),('recent','FEATURED WORK'),('stack','STACK'),('stats','STATS')),1):
+    for i, (name, title) in enumerate((('about','ABOUT'),('recent','FEATURED WORK'),('play','PLAY'),('stack','STACK'),('stats','STATS')),1):
         body = text(0,31,f'{i:02d}',10,'muted') + text(30,31,title,11) + line(50+len(title)*7,27,620,27)
         write_pair(out,'hd-'+name,title,title,58,body)
     body = text(310,26,'ETHAN B. CHEN',26,anchor='middle',extra='letter-spacing="3"') + text(310,53,'@'+data['login'],12,'muted','middle')
     body += text(310,78,'CODE / EXPERIMENTS / SYSTEMS',9,'muted','middle')
     write_pair(out,'identity','Ethan B. Chen','Ethan B. Chen, @'+data['login'],102,body)
+    draw_experience(json.loads((ROOT/'profile.json').read_text()).get('experience',[]),out)
     draw_pond(days,out)
     draw_demos(out)
     draw_atlas(repos,out)

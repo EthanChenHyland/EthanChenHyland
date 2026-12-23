@@ -9,10 +9,10 @@ def panel(title, body):
 
 def field_guide(data):
     routes = [
-        ('I LIKE GAMES & SEARCH', 'FunChessEngine', 'Follow a position from legal moves to search to evaluation. The recorded self-play demo below shows the engine choosing for both sides.'),
+        ('I LIKE GAMES & SEARCH', 'FunChessEngine', 'Follow a position from legal moves to search to evaluation. The recorded self-play demo under Featured Work shows the engine choosing for both sides.'),
         ('I LIKE MUSIC & SIGNALS', 'PianoMirRustPublic', 'Follow audio through pitch evidence and alignment with a known score. Open the lab results below to see what the captured example actually measured.'),
         ('I LIKE DATA & AUTOMATION', 'kitcoscraper', 'Explore the path from a web source to extracted data. The project notes show its latest public change.'),
-        ('I LIKE AI EXPERIMENTS', 'the-great-prompt-off', 'Explore a project organized around comparing prompts. The project browser below contains its current languages and latest public activity.'),
+        ('I LIKE AI EXPERIMENTS', 'the-great-prompt-off', 'Explore a project organized around comparing prompts. The project browser under Featured Work contains its current languages and latest public activity.'),
     ]
     repos = {r['name']:r for r in data['repositories']}
     cards=[]

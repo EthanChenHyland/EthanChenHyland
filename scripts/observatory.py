@@ -4,6 +4,10 @@ from datetime import date
 from svg import esc, line, rect, text, write_pair
 
 
+CODES = {'TypeScript':'TS','JavaScript':'JS','Python':'PY','HTML':'HTML','CSS':'CSS','Rust':'RS',
+         'Java':'JAVA','C#':'C#','Swift':'SW','Shell':'SH'}
+
+
 def next_target(value, step):
     return (value // step + 1) * step
 
@@ -19,21 +23,24 @@ def draw_atlas(repos, out):
     for repo in ordered:
         totals.update({k:v for k,v in repo['languages'].items() if v > 0})
     languages = sorted(totals, key=lambda k: (-totals[k], k))[:6]
-    height = max(6,len(ordered)) * 42 + 103
-    body = text(0,16,'PROJECT ATLAS',10,'muted') + text(620,16,'SHARED LANGUAGES',10,'muted','end')
-    ys = {lang:62+i*42 for i,lang in enumerate(languages)}
-    for i,repo in enumerate(ordered):
-        y = 62+i*42
-        for lang in languages:
-            if repo['languages'].get(lang,0) > 0:
-                body += f'<path d="M238 {y-4} C330 {y-4} 368 {ys[lang]-4} 460 {ys[lang]-4}" class="rule" stroke-width="1.2"/>'
-        label = repo['name'] if len(repo['name']) <= 29 else repo['name'][:28]+'…'
-        body += text(0,y,label,11) + rect(235,y-7,6,6)
-    for lang,y in ys.items():
-        body += rect(457,y-7,6,6) + text(478,y,lang,12)
-    body += line(0,height-49,620,height-49)
-    body += text(0,height-25,'Connections show presence, not proficiency or code volume.',10,'muted')
-    body += text(0,height-7,'Six largest languages by bytes · full comparison below',9,'muted')
+    codes = [CODES.get(lang, lang[:4].upper()) for lang in languages]
+    split = (len(ordered)+1)//2
+    height = max(1,split)*20 + 104
+    body = text(0,16,'PROJECT ATLAS',10,'muted') + text(620,16,'LANGUAGES PRESENT',10,'muted','end')
+    for half, group in enumerate((ordered[:split], ordered[split:])):
+        left = half*324
+        for j,code in enumerate(codes if group else []):
+            body += text(left+163+j*25,42,code,8,'muted','middle')
+        for i,repo in enumerate(group):
+            y = 64+i*20
+            label = repo['name'] if len(repo['name']) <= 25 else repo['name'][:24]+'…'
+            body += text(left,y,label,10)
+            for j,lang in enumerate(languages):
+                present = repo['languages'].get(lang,0) > 0
+                body += rect(left+159+j*25,y-8,8,8,'ink' if present else 'soft')
+    body += line(0,height-46,620,height-46)
+    body += text(0,height-25,' · '.join(f'{c} {l}' for c,l in zip(codes,languages) if c != l.upper()),9,'muted')
+    body += text(0,height-8,'Filled means present, not proficiency · full comparison below',9,'muted')
     if not ordered:
         body += text(0,62,'No public projects yet.',12,'muted')
     desc = 'Project language connections. '+ '; '.join(r['name']+': '+', '.join(k for k in languages if r['languages'].get(k,0)>0) for r in ordered)

@@ -1,5 +1,6 @@
 """Edge cases that could silently misrepresent real activity."""
 from datetime import date,timedelta
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -7,6 +8,7 @@ import unittest
 import xml.etree.ElementTree as ET
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from generate_profile import featured_repos, language_totals, render, recent_repos, streaks, validate_data, weekly
+from svg import ROOT
 from make_ascii import prepare, render_ascii
 from PIL import Image
 
@@ -68,7 +70,7 @@ class ActivityTests(unittest.TestCase):
             render(data,tmp)
             data['repositories']=[{'name':'A&B<repo>','primary':'Python','description':'<script> & "quoted"\x01',
                                    'url':'https://github.com/Example/example','pushed':'2026-01-01','archived':False,'languages':{'Python':1}}]
-            data['repositories'].append(dict(data['repositories'][0], name='FunChessEngine'))
+            data['repositories'].append(dict(data['repositories'][0], name=json.loads((ROOT/'profile.json').read_text())['featured_repositories'][0]))
             render(data,tmp)
             for path in Path(tmp).glob('*.svg'):
                 ET.parse(path)
