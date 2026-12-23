@@ -38,6 +38,7 @@ def extras(data, out):
     rows=''.join(f'<tr><td>{d["date"]}</td><td>{d["count"]}</td></tr>' for d in reversed(data['days'][-7:]))
     total=sum(d['count'] for d in data['days'][-7:])
     return f'''<a name="puzzle"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/puzzle-dark.svg">
   <img src="generated/puzzle.svg" width="620" alt="{esc(description)}">

@@ -48,6 +48,7 @@ and tools for the web. This page follows the work as it changes.</p>
 
 <!-- profile-extras:start -->
 <a name="puzzle"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/puzzle-dark.svg">
   <img src="generated/puzzle.svg" width="620" alt="White king on d3; White queen on b2; Black king on e1. White to move, mate in one.">
