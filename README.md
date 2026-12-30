@@ -161,9 +161,9 @@ around AI and healthcare, computer vision, and music.</p>
 <!-- discovery:start -->
 <details>
 <summary><samp>THE FROG PICKED A PROJECT FOR YOU</samp></summary>
-<p><b><a href="https://github.com/EthanChenHyland/avoid.love">avoid.love</a></b></p>
-<p>A cinematic, interactive love story in 28 chapters — scroll-driven films, tactile details, and a living finale.</p>
-<p><sub>A rotating daily spotlight · 2026-12-29 UTC</sub></p>
+<p><b><a href="https://github.com/EthanChenHyland/avoid.love-v1">avoid.love-v1</a></b></p>
+<p>An interactive anti-love protocol: a scroll-driven web art experience about avoidance, attachment, and the messages you never send.</p>
+<p><sub>A rotating daily spotlight · 2026-12-30 UTC</sub></p>
 </details>
 <!-- discovery:end -->
 
@@ -181,15 +181,15 @@ around AI and healthcare, computer vision, and music.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/puzzle-dark.svg">
-  <img src="generated/puzzle.svg" width="620" alt="White king on c6; Black king on a5; White queen on f3. White to move, mate in one.">
+  <img src="generated/puzzle.svg" width="620" alt="White queen on a7; White king on d3; Black king on e1. White to move, mate in one.">
 </picture>
 <details>
 <summary><samp>NEED A HINT?</samp></summary>
-<p>The queen delivers mate on rank <b>3</b>. Look for a square that checks the king and removes its escape squares.</p>
+<p>The queen delivers mate on rank <b>1</b>. Look for a square that checks the king and removes its escape squares.</p>
 </details>
 <details>
 <summary><samp>REVEAL THE MOVE</samp></summary>
-<p><b>Qa3#</b> — move the queen from <b>f3</b> to <b>a3</b>. The black king is in check with no legal escape.</p>
+<p><b>Qg1#</b> — move the queen from <b>a7</b> to <b>g1</b>. The black king is in check with no legal escape.</p>
 <p><sub>One of 16 verified practice positions, rotating daily. # means checkmate.</sub></p>
 </details>
 <a name="more-fun-stuff"></a>
@@ -197,8 +197,8 @@ around AI and healthcare, computer vision, and music.</p>
 <summary><samp>MORE FUN STUFF</samp></summary>
 
 <details>
-<summary><samp>OPEN THE 7-DAY ACTIVITY DIARY · 213 CONTRIBUTIONS</samp></summary>
-<table><thead><tr><th>Date (UTC)</th><th>Contributions</th></tr></thead><tbody><tr><td>2026-12-29</td><td>0</td></tr><tr><td>2026-12-28</td><td>2</td></tr><tr><td>2026-12-27</td><td>1</td></tr><tr><td>2026-12-26</td><td>1</td></tr><tr><td>2026-12-25</td><td>144</td></tr><tr><td>2026-12-24</td><td>64</td></tr><tr><td>2026-12-23</td><td>1</td></tr></tbody></table>
+<summary><samp>OPEN THE 7-DAY ACTIVITY DIARY · 212 CONTRIBUTIONS</samp></summary>
+<table><thead><tr><th>Date (UTC)</th><th>Contributions</th></tr></thead><tbody><tr><td>2026-12-30</td><td>0</td></tr><tr><td>2026-12-29</td><td>0</td></tr><tr><td>2026-12-28</td><td>2</td></tr><tr><td>2026-12-27</td><td>1</td></tr><tr><td>2026-12-26</td><td>1</td></tr><tr><td>2026-12-25</td><td>144</td></tr><tr><td>2026-12-24</td><td>64</td></tr></tbody></table>
 <p><sub>GitHub contribution-calendar counts, updated with the profile. The current UTC day may be incomplete.</sub></p>
 </details>
 <a name="field-guide"></a>
@@ -232,7 +232,7 @@ around AI and healthcare, computer vision, and music.</p>
 </details>
 <details>
 <summary><samp>THIS WEEK IN NUMBERS</samp></summary>
-<p><b>213 contributions</b> across 6 active days.</p><p>+193 contributions compared with the preceding seven days (20).</p><p>Busiest day: 2026-12-25 (144 contributions).</p><p><sub>2026-12-23 through 2026-12-29 UTC. The current day may be incomplete. Activity counts describe frequency, not code quality.</sub></p>
+<p><b>212 contributions</b> across 5 active days.</p><p>+191 contributions compared with the preceding seven days (21).</p><p>Busiest day: 2026-12-25 (144 contributions).</p><p><sub>2026-12-24 through 2026-12-30 UTC. The current day may be incomplete. Activity counts describe frequency, not code quality.</sub></p>
 </details>
 <details>
 <summary><samp>THE CHESS CORNER · 16 CHALLENGES</samp></summary>
@@ -552,7 +552,7 @@ around AI and healthcare, computer vision, and music.</p>
 <p>Open a month to see its activity and three busiest dates. Boundary months cover only the dates included in the rolling 365-day snapshot; today may be incomplete.</p>
 <details>
 <summary><samp>DECEMBER 2026 · 306 CONTRIBUTIONS</samp></summary>
-<p>16 active days across 29 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-12-25</td><td>144</td></tr><tr><td>2026-12-24</td><td>64</td></tr><tr><td>2026-12-11</td><td>32</td></tr></table><p><sub>Coverage: 2026-12-01 through 2026-12-29 UTC.</sub></p>
+<p>16 active days across 30 days in the snapshot.</p><table><tr><th>Most active dates</th><th>Contributions</th></tr><tr><td>2026-12-25</td><td>144</td></tr><tr><td>2026-12-24</td><td>64</td></tr><tr><td>2026-12-11</td><td>32</td></tr></table><p><sub>Coverage: 2026-12-01 through 2026-12-30 UTC.</sub></p>
 </details>
 <details>
 <summary><samp>NOVEMBER 2026 · 686 CONTRIBUTIONS</samp></summary>
@@ -600,7 +600,7 @@ around AI and healthcare, computer vision, and music.</p>
 </details>
 <details>
 <summary><samp>DECEMBER 2025 · 0 CONTRIBUTIONS</samp></summary>
-<p>0 active days across 2 days in the snapshot.</p><p>No contributions recorded in this part of the calendar.</p><p><sub>Coverage: 2025-12-30 through 2025-12-31 UTC.</sub></p>
+<p>0 active days across 1 days in the snapshot.</p><p>No contributions recorded in this part of the calendar.</p><p><sub>Coverage: 2025-12-31 through 2025-12-31 UTC.</sub></p>
 </details>
 </details>
 <details>
@@ -788,11 +788,11 @@ around AI and healthcare, computer vision, and music.</p>
 <div align="left">
 
 <!-- activity-text:start -->
-2101 contributions across 111 active days. Best Sunday–Saturday week: 399 contributions. 2025-12-30 through 2026-12-29, UTC.
+2101 contributions across 111 active days. Best Sunday–Saturday week: 399 contributions. 2025-12-31 through 2026-12-30, UTC.
 
-Current: 7 days (2026-12-22 / 2026-12-28). Longest within the last 365 days: 23 days (2026-10-07 / 2026-10-29).
+Current: 0 days (No active run). Longest within the last 365 days: 23 days (2026-10-07 / 2026-10-29).
 
-Last 7 UTC days: 213 contributions; previous 7 days: 20; last 30 days: 306 contributions over 16 active days. Includes today, which is unfinished.
+Last 7 UTC days: 212 contributions; previous 7 days: 21; last 30 days: 306 contributions over 16 active days. Includes today, which is unfinished.
 
 contributions: 2101, next checkpoint 2200; active days: 111, next checkpoint 125; languages: 15, next checkpoint 20. Activity uses the rolling 365-day window; language count uses current public code. These are automatic numeric checkpoints, not GitHub awards.
 
